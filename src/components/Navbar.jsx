@@ -66,9 +66,6 @@ function Navbar() {
               Experience
             </a>
             <a href="#projects" className="hover:text-blue-600">
-              Projects
-            </a>
-            <a href="#skills" className="hover:text-blue-600">
               Skills
             </a>
             <a href="#contact" className="hover:text-blue-600">
@@ -91,9 +88,6 @@ function Navbar() {
             Experience
           </a>
           <a href="#projects" className="hover:text-blue-600">
-            Projects
-          </a>
-          <a href="#skills" className="hover:text-blue-600">
             Skills
           </a>
           <a href="#contact" className="hover:text-blue-600">
